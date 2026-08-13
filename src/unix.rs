@@ -98,6 +98,7 @@ extern "C" {
             target_os = "emscripten",
             target_os = "fuchsia",
             target_env = "mlibc",
+            target_os = "onyx",
         ),
         link_name = "__errno_location"
     )]
